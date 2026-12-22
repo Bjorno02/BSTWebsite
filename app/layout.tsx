@@ -6,8 +6,8 @@ import MorningClassesPopup from './components/MorningClassesPopup';
 
 export const metadata: Metadata = {
   title: "BST Jiu Jitsu - Blood, Sweat & Tears",
-  description: "Premier martial arts training in Peabody, MA. Jiu-Jitsu, MMA, Muay Thai, and Kids classes. No contracts, no commitment.",
-  keywords: "jiu jitsu, MMA, muay thai, martial arts, Peabody, Massachusetts, Sean Rubchinuk, Diego Martin, self defense",
+  description: "Premier martial arts training in Peabody, MA. Jiu-Jitsu, MMA, and Muay Thai classes. No contracts, no commitment.",
+  keywords: "jiu jitsu, MMA, muay thai, martial arts, Peabody, Massachusetts, Sean Rubchinuk, self defense",
   viewport: "width=device-width, initial-scale=1",
   icons: {
     icon: "/bst-logo.PNG",

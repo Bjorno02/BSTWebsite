@@ -142,6 +142,14 @@ const DropdownLink = styled(Link)`
   }
 `;
 
+const DropdownComingSoon = styled.div`
+  display: block;
+  padding: 1rem;
+  color: ${colors.white};
+  opacity: 0.7;
+  cursor: default;
+`;
+
 const DropdownTitle = styled.div`
   font-family: 'Orbitron', monospace;
   font-weight: 700;
@@ -398,6 +406,19 @@ const MobileDropdownLink = styled(Link)`
   }
 `;
 
+const MobileDropdownComingSoon = styled.div`
+  display: none;
+  
+  @media (max-width: 1240px) {
+    display: block;
+    padding: 0.75rem 3rem;
+    color: ${colors.white};
+    opacity: 0.7;
+    cursor: default;
+    font-size: 0.9rem;
+  }
+`;
+
 const MobileContactButton = styled(Link)`
   display: none;
   
@@ -494,12 +515,20 @@ function Navigation() {
               </DropdownLink>
               <DropdownLink href="/programs/muay-thai">
                 <DropdownTitle>Muay Thai</DropdownTitle>
-                <DropdownDescription>Traditional striking with Diego Martin</DropdownDescription>
+                <DropdownDescription>Traditional striking, the art of eight limbs</DropdownDescription>
               </DropdownLink>
-              <DropdownLink href="/programs/kids">
-                <DropdownTitle>Kids</DropdownTitle>
-                <DropdownDescription>Age-appropriate martial arts for children</DropdownDescription>
+              <DropdownLink href="/programs/boxing">
+                <DropdownTitle>Boxing</DropdownTitle>
+                <DropdownDescription>Fundamentals and all-levels classes</DropdownDescription>
               </DropdownLink>
+              <DropdownLink href="/programs/wrestling">
+                <DropdownTitle>Wrestling</DropdownTitle>
+                <DropdownDescription>Takedowns, takedown defense, and control</DropdownDescription>
+              </DropdownLink>
+              <DropdownComingSoon>
+                <DropdownTitle>MMA</DropdownTitle>
+                <DropdownDescription>Coming soon</DropdownDescription>
+              </DropdownComingSoon>
             </Dropdown>
           </NavItem>
 
@@ -517,10 +546,6 @@ function Navigation() {
               <DropdownLink href="/instructors/sean-rubchinuk">
                 <DropdownTitle>Sean Rubchinuk</DropdownTitle>
                 <DropdownDescription>Head Coach & World Champion</DropdownDescription>
-              </DropdownLink>
-              <DropdownLink href="/instructors/diego-martin">
-                <DropdownTitle>Diego Martin</DropdownTitle>
-                <DropdownDescription>Muay Thai Instructor</DropdownDescription>
               </DropdownLink>
               <DropdownLink href="/instructors/bjorn-shurdha">
                 <DropdownTitle>Bjorn Shurdha</DropdownTitle>
@@ -540,10 +565,6 @@ function Navigation() {
               Pricing
             </NavButton>
             <Dropdown $isOpen={openDropdown === 'pricing'}>
-              <DropdownLink href="/pricing/30-days">
-                <DropdownTitle>30 Days of Jiu-Jitsu</DropdownTitle>
-                <DropdownDescription>$49.99 for a full month — includes the 5 PM beginner class</DropdownDescription>
-              </DropdownLink>
               <DropdownLink href="/pricing/drop-in">
                 <DropdownTitle>Drop-In Classes</DropdownTitle>
                 <DropdownDescription>Single class and day pass options</DropdownDescription>
@@ -555,10 +576,6 @@ function Navigation() {
               <DropdownLink href="/pricing/muay-thai">
                 <DropdownTitle>Muay Thai Only</DropdownTitle>
                 <DropdownDescription>Unlimited Muay Thai classes</DropdownDescription>
-              </DropdownLink>
-              <DropdownLink href="/pricing/kids">
-                <DropdownTitle>Kids Program</DropdownTitle>
-                <DropdownDescription>Kids Jiu-Jitsu and Wrestling</DropdownDescription>
               </DropdownLink>
               <DropdownLink href="/pricing/special-offer">
                 <DropdownTitle>Unlimited Membership</DropdownTitle>
@@ -611,9 +628,15 @@ function Navigation() {
               <MobileDropdownLink href="/programs/muay-thai" onClick={closeMobileMenu}>
                 Muay Thai
               </MobileDropdownLink>
-              <MobileDropdownLink href="/programs/kids" onClick={closeMobileMenu}>
-                Kids
+              <MobileDropdownLink href="/programs/boxing" onClick={closeMobileMenu}>
+                Boxing
               </MobileDropdownLink>
+              <MobileDropdownLink href="/programs/wrestling" onClick={closeMobileMenu}>
+                Wrestling
+              </MobileDropdownLink>
+              <MobileDropdownComingSoon>
+                MMA (Coming Soon)
+              </MobileDropdownComingSoon>
             </MobileDropdown>
           </MobileNavItem>
 
@@ -631,9 +654,6 @@ function Navigation() {
               <MobileDropdownLink href="/instructors/sean-rubchinuk" onClick={closeMobileMenu}>
                 Sean Rubchinuk
               </MobileDropdownLink>
-              <MobileDropdownLink href="/instructors/diego-martin" onClick={closeMobileMenu}>
-                Diego Martin
-              </MobileDropdownLink>
               <MobileDropdownLink href="/instructors/bjorn-shurdha" onClick={closeMobileMenu}>
                 Bjorn Shurdha
               </MobileDropdownLink>
@@ -648,9 +668,6 @@ function Navigation() {
               Pricing
             </MobileNavButton>
             <MobileDropdown $isOpen={mobileDropdownOpen === 'pricing'}>
-              <MobileDropdownLink href="/pricing/30-days" onClick={closeMobileMenu}>
-                30 Days of Jiu-Jitsu
-              </MobileDropdownLink>
               <MobileDropdownLink href="/pricing/drop-in" onClick={closeMobileMenu}>
                 Drop-In Classes
               </MobileDropdownLink>
@@ -659,9 +676,6 @@ function Navigation() {
               </MobileDropdownLink>
               <MobileDropdownLink href="/pricing/muay-thai" onClick={closeMobileMenu}>
                 Muay Thai Only
-              </MobileDropdownLink>
-              <MobileDropdownLink href="/pricing/kids" onClick={closeMobileMenu}>
-                Kids Program
               </MobileDropdownLink>
               <MobileDropdownLink href="/pricing/special-offer" onClick={closeMobileMenu}>
                 Unlimited Membership

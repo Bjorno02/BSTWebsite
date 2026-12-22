@@ -213,8 +213,7 @@ export default function MuayThaiPage() {
         <Section>
           <SectionTitle>About Our Muay Thai Program</SectionTitle>
           <Text>
-            Experience authentic Muay Thai training under the expert guidance of Diego Martin, 
-            a multiple-time medalist and AGL Rank 5 instructor. Our program teaches the 
+            Experience authentic Muay Thai training at BST. Our program teaches the 
             traditional art of eight limbs, combining punches, kicks, elbows, and knees 
             into a devastating striking system.
           </Text>
@@ -226,11 +225,10 @@ export default function MuayThaiPage() {
         </Section>
 
         <InstructorHighlight>
-          <InstructorName>Diego Martin</InstructorName>
+          <InstructorName>Nico Mangano</InstructorName>
           <Text>
-            Multiple-time medalist and AGL Rank 5 Muay Thai instructor with years of 
-            competitive experience and teaching expertise. Diego brings authentic 
-            Thai boxing techniques and traditional training methods to BST.
+            Undefeated amateur Muay Thai fighter with a background in athletics. Emphasizes 
+            technique, fitness, and discipline in a supportive environment.
           </Text>
         </InstructorHighlight>
 

@@ -214,15 +214,6 @@ export default function Instructors() {
         </InstructorSection>
 
         <InstructorSection>
-          <InstructorName>Diego Martin</InstructorName>
-          <InstructorTitle>Muay Thai Instructor</InstructorTitle>
-          <InstructorDescription>
-            Traditional Muay Thai instructor with extensive experience in 
-            the art of eight limbs. Teaches authentic Thai boxing techniques.
-          </InstructorDescription>
-        </InstructorSection>
-
-        <InstructorSection>
           <InstructorName>Bjorn Shurdha</InstructorName>
           <InstructorTitle>Jiu Jitsu Instructor</InstructorTitle>
           <InstructorDescription>

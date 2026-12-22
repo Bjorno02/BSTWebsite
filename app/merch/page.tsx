@@ -698,6 +698,37 @@ export default function Merch() {
           <Subtitle>BST Apparel & Gear</Subtitle>
         </HeroSection>
 
+        <NewestShowcaseSection>
+          <NewestShowcaseHeader>
+            <NewestShowcaseTitle>BST MMA Gear Lineup</NewestShowcaseTitle>
+            <NewestShowcaseSub>
+              Referral rashguard set, Thai set, and T-shirt.
+            </NewestShowcaseSub>
+          </NewestShowcaseHeader>
+
+          <StandaloneImageContainer style={{ maxWidth: '620px', marginTop: 0, marginBottom: '1.5rem' }}>
+            <Image
+              src="/bst-mma-gear-lineup.png"
+              alt="BST MMA gear lineup: referral rashguard set with shorts, Thai set with tank and Muay Thai shorts, and Blood Sweat and Tears MMA T-shirt"
+              width={941}
+              height={1671}
+              sizes="(max-width: 768px) 100vw, 620px"
+              style={{
+                width: '100%',
+                height: 'auto',
+                display: 'block'
+              }}
+              priority
+            />
+          </StandaloneImageContainer>
+
+          <div style={{ textAlign: 'center' }}>
+            <ContactOrderLink href="/contact">Contact Us to Order</ContactOrderLink>
+          </div>
+        </NewestShowcaseSection>
+
+        <SectionDivider />
+
         <LatestDropSection>
           <NewestDropCard>
             <NewestDropTitle>Shop Our Newest Rashguard</NewestDropTitle>
